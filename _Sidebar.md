@@ -1,5 +1,6 @@
 # Table of Contents  
-## [Home]Home (#Home )  
+## Home
+[Introduction](#Introduction)  
 [How it works](#How_it_works)  
 ## Backend
 [SpringBoot](#SpringBoot)
