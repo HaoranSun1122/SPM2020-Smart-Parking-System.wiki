@@ -6,4 +6,5 @@ xmlUnit which simplifies XML testing ( comparing and evaluating )
 JUnit is a worthy tool that every developer should know about and use heavily in the daily work.
 
 During the process of testing the applications developers may face many problems. The flow of an application cannot be tested only using main() method. For example, for a web application if we want to test the flow we need to deploy it on the server and if there is a change in java code the application should be restarted again. Testing time will increase.
+
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fgithub.com%2Fjunit-team&psig=AOvVaw2bfj7teteqILglxpkHDaq7&ust=1615933503559000&source=images&cd=vfe&ved=0CAMQjB1qFwoTCOj2jMars-8CFQAAAAAdAAAAABAK)
