@@ -1,5 +1,5 @@
-## Table of Contents  
-##### Home 
+# Table of Contents  
+## Home 
 [How it works](#How_it_works)  
 [Emphasis](#emphasis)  
 ...snip...    
