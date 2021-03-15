@@ -9,7 +9,8 @@ Managers can use this system to better manage the entire parking lot. The specif
 * parking lot management* 
 * notification management
 
-# Drivers can find parking spaces more efficiently. The specific functions include:
+# Drivers 
+Drivers can find parking spaces more efficiently. The specific functions include:
 * View notification
 * Book a parking space
 * View parking map
