@@ -17,6 +17,8 @@
 ## Test
 [Junit](#Junit)
 
+[Swagger](#Swagger)
+
 [Jenkins](#Jenkins)
 
 <a name="headers"/>
